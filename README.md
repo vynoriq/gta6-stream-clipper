@@ -1,8 +1,9 @@
-# 🎬 Vynoriq Stream Clipper
+# 🎬 GTA 6 AI Stream Clipper — by Vynoriq
 
 **Tum khelo. Clipper dekhta hai. Moment aaya → Short ready.**
 
-A free, open-source, **local** AI clipper for live streamers (GTA 6, Valorant, BGMI on PC, anything in OBS).
+A free, open-source, **local** AI clipper for **GTA 6 live streams** (and Valorant, BGMI on PC, Minecraft — any game in OBS).
+Auto-clip your best GTA 6 moments into YouTube Shorts, Instagram Reels and TikToks while you stream.
 While you stream, it listens for the moment — your shout, your chat exploding, or one hotkey — and turns it into a
 **vertical 1080×1920 Short** with **word-by-word captions**, an **AI title + viral score**, and a **one-click YouTube upload**.
 No editor. No monthly fee. Your files never leave your PC (except the upload you approve).
@@ -91,3 +92,6 @@ the transcript text to Gemini (if you enable AI) and the clips you choose to upl
 ## 📄 License
 
 MIT © 2026 Vynoriq — free for personal and commercial use. Made in Pakistan 🇵🇰 · [vynoriq.com](https://vynoriq.com)
+
+---
+<sub>Keywords: GTA 6 clipper, GTA VI stream clips, auto clip Twitch YouTube live, AI shorts maker, OBS replay buffer clipper, Hinglish captions, Urdu captions. GTA and Grand Theft Auto are trademarks of Take-Two Interactive; this project is not affiliated with or endorsed by them.</sub>
