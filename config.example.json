@@ -1,0 +1,21 @@
+{
+  "obs": { "host": "localhost", "port": 4455 },
+  "output_dir": "clips",
+  "clip": { "pre_seconds": 38, "post_seconds": 14, "cooldown_seconds": 30 },
+  "layout": {
+    "canvas": [1920, 1080],
+    "game_box": [0, 0, 1920, 1080],
+    "face_box": [1440, 780, 480, 300],
+    "game_height": 1100
+  },
+  "triggers": {
+    "hotkey": { "enabled": true, "key": "<f8>" },
+    "shout":  { "enabled": true, "device": null, "learn_seconds": 120, "jump_db": 12, "min_seconds": 0.3 },
+    "chat":   { "enabled": false, "url": "https://www.youtube.com/watch?v=YOUR_LIVE_ID",
+                "window_seconds": 10, "baseline_seconds": 180, "multiplier": 2.5, "min_messages": 5 }
+  },
+  "captions": { "enabled": true, "model": "small", "language": null, "device": "auto", "words_per_line": 3 },
+  "ai": { "enabled": true, "model": "gemini-2.5-flash", "language_hint": "Hinglish / Roman Urdu" },
+  "youtube": { "auto_upload_min_score": 0, "privacy": "private", "description": "", "pause_between_chunks": 0.5 },
+  "dashboard": { "enabled": true, "port": 8765, "open_browser": true }
+}
