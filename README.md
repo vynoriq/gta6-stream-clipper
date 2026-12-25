@@ -2,6 +2,13 @@
 
 > 🌐 **More free tools and Windows software at [vynoriq.com](https://vynoriq.com)**: [Free tools](https://vynoriq.com/tools/) · [Toolbox](https://vynoriq.com/tools/all/) · [Software](https://vynoriq.com/software/)
 
+## In short
+
+- **What it does:** Watches your GTA 6 (or any OBS game) live stream and auto-clips the best moments, on a shout, a chat spike or a hotkey, into vertical Shorts with captions, an AI title and YouTube upload.
+- **Why use it:** Grow your channel between streams without hours of scrubbing VODs. Free and open source.
+- **Price:** Free. More free tools and software at [vynoriq.com](https://vynoriq.com).
+
+
 **Tum khelo. Clipper dekhta hai. Moment aaya → Short ready.**
 
 A free, open-source, **local** AI clipper for **GTA 6 live streams** (and Valorant, BGMI on PC, Minecraft — any game in OBS).
